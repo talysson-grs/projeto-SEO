@@ -1,0 +1,90 @@
+[
+  {
+    "sessao": "sess_1795808925380_gibg7e",
+    "tipo": "page_view",
+    "timestamp": 1795808925382,
+    "url": "file:///C:/Users/LabInfo/Downloads/reflexoes_de_um_rico_curso_coaching.html",
+    "viewport": {
+      "w": 1231,
+      "h": 529
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Reflexões de um Rico | Curso de Desenvolvimento Pessoal e Coaching"
+    }
+  },
+  {
+    "sessao": "sess_1795808925380_gibg7e",
+    "tipo": "time_on_section",
+    "timestamp": 1795808931289,
+    "url": "file:///C:/Users/LabInfo/Downloads/reflexoes_de_um_rico_curso_coaching.html",
+    "viewport": {
+      "w": 1231,
+      "h": 529
+    },
+    "scrollY": 182.88287353515625,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 6
+    }
+  },
+  {
+    "sessao": "sess_1795808925380_gibg7e",
+    "tipo": "time_on_section",
+    "timestamp": 1795808934280,
+    "url": "file:///C:/Users/LabInfo/Downloads/reflexoes_de_um_rico_curso_coaching.html",
+    "viewport": {
+      "w": 1231,
+      "h": 529
+    },
+    "scrollY": 266.6666564941406,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 3
+    }
+  },
+  {
+    "sessao": "sess_1795808925380_gibg7e",
+    "tipo": "time_on_section",
+    "timestamp": 1795808951025,
+    "url": "file:///C:/Users/LabInfo/Downloads/reflexoes_de_um_rico_curso_coaching.html",
+    "viewport": {
+      "w": 1231,
+      "h": 529
+    },
+    "scrollY": 219.81982421875,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 17
+    }
+  },
+  {
+    "sessao": "sess_1795808925380_gibg7e",
+    "tipo": "scroll",
+    "timestamp": 1795808951344,
+    "url": "file:///C:/Users/LabInfo/Downloads/reflexoes_de_um_rico_curso_coaching.html",
+    "viewport": {
+      "w": 1231,
+      "h": 529
+    },
+    "scrollY": 721.62158203125,
+    "dados": {
+      "profundidade": 25
+    }
+  },
+  {
+    "sessao": "sess_1795808925380_gibg7e",
+    "tipo": "time_on_section",
+    "timestamp": 1795808951347,
+    "url": "file:///C:/Users/LabInfo/Downloads/reflexoes_de_um_rico_curso_coaching.html",
+    "viewport": {
+      "w": 1231,
+      "h": 529
+    },
+    "scrollY": 721.62158203125,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 0
+    }
+  }
+]
